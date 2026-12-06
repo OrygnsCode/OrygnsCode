@@ -28,6 +28,7 @@ Hosted tools and applications maintained by Orygn.
 
 | Product | What it does | Link |
 | --- | --- | --- |
+| **autocad-mcp** | MCP server that lets AI agents work in AutoCAD the way an engineer does, starting with Plant 3D: P&IDs, 3D piping, equipment, isometrics and project data | [orygn.tech/products/autocad-mcp](https://orygn.tech/products/autocad-mcp) |
 | **BitSeal** | File integrity and tamper detection | [orygn.tech/products/bitseal](https://orygn.tech/products/bitseal) |
 | **OPA MCP** | Open Policy Agent MCP server for authoring and debugging Rego policies | [orygn.tech/products/opa-mcp](https://orygn.tech/products/opa-mcp) |
 | **DiligenceDesk** | Due-diligence workflow and document review | [orygn.tech/products/diligencedesk](https://orygn.tech/products/diligencedesk) |
