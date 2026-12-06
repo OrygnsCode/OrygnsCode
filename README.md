@@ -37,6 +37,7 @@ Hosted tools and applications maintained by Orygn.
 | **Vendor Access Vault** | Vendor credential and access tracking | [orygn.tech/products/vendor-vault](https://orygn.tech/products/vendor-vault) |
 | **Beaconly** | Free AI discoverability audit for any site | [orygn.tech/products/beaconly](https://orygn.tech/products/beaconly) |
 | **Discord MCP** | Discord server management MCP for AI agents: chat, moderation, admin, and full server building. Formerly Omnicord | [orygn.tech/products/discord-mcp](https://orygn.tech/products/discord-mcp) |
+| **Orygn for Discord** | The hosted Discord MCP server: manage a Discord server by asking Claude, ChatGPT or another AI app, with nothing to install | [gg.orygn.tech](https://gg.orygn.tech) |
 | **Deposit Record** | Free, statute-cited security deposit return tool for small landlords | [orygn.tech/products/deposit-record](https://orygn.tech/products/deposit-record) |
 
 ---
