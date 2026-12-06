@@ -29,16 +29,16 @@ Hosted tools and applications maintained by Orygn.
 | Product | What it does | Link |
 | --- | --- | --- |
 | **autocad-mcp** | MCP server that lets AI agents work in AutoCAD the way an engineer does, starting with Plant 3D: P&IDs, 3D piping, equipment, isometrics and project data | [orygn.tech/products/autocad-mcp](https://orygn.tech/products/autocad-mcp) |
-| **BitSeal** | File integrity and tamper detection | [orygn.tech/products/bitseal](https://orygn.tech/products/bitseal) |
 | **OPA MCP** | Open Policy Agent MCP server for authoring and debugging Rego policies | [orygn.tech/products/opa-mcp](https://orygn.tech/products/opa-mcp) |
-| **DiligenceDesk** | Due-diligence workflow and document review | [orygn.tech/products/diligencedesk](https://orygn.tech/products/diligencedesk) |
-| **File X-Ray** | Deep file inspection and metadata analysis | [orygn.tech/products/file-xray](https://orygn.tech/products/file-xray) |
-| **WebShield** | Lightweight website protection layer | [orygn.tech/products/webshield](https://orygn.tech/products/webshield) |
-| **Vendor Access Vault** | Vendor credential and access tracking | [orygn.tech/products/vendor-vault](https://orygn.tech/products/vendor-vault) |
-| **Beaconly** | Free AI discoverability audit for any site | [orygn.tech/products/beaconly](https://orygn.tech/products/beaconly) |
-| **Discord MCP** | Discord server management MCP for AI agents: chat, moderation, admin, and full server building. Formerly Omnicord | [orygn.tech/products/discord-mcp](https://orygn.tech/products/discord-mcp) |
 | **Orygn for Discord** | The hosted Discord MCP server: manage a Discord server by asking Claude, ChatGPT or another AI app, with nothing to install | [gg.orygn.tech](https://gg.orygn.tech) |
+| **Discord MCP** | Discord server management MCP for AI agents: chat, moderation, admin, and full server building. Formerly Omnicord | [orygn.tech/products/discord-mcp](https://orygn.tech/products/discord-mcp) |
+| **File X-Ray** | Deep file inspection and metadata analysis | [orygn.tech/products/file-xray](https://orygn.tech/products/file-xray) |
 | **Deposit Record** | Free, statute-cited security deposit return tool for small landlords | [orygn.tech/products/deposit-record](https://orygn.tech/products/deposit-record) |
+| **DiligenceDesk** | Due-diligence workflow and document review | [orygn.tech/products/diligencedesk](https://orygn.tech/products/diligencedesk) |
+| **Vendor Access Vault** | Vendor credential and access tracking | [orygn.tech/products/vendor-vault](https://orygn.tech/products/vendor-vault) |
+| **WebShield** | Lightweight website protection layer | [orygn.tech/products/webshield](https://orygn.tech/products/webshield) |
+| **BitSeal** | File integrity and tamper detection | [orygn.tech/products/bitseal](https://orygn.tech/products/bitseal) |
+| **Beaconly** | Free AI discoverability audit for any site | [orygn.tech/products/beaconly](https://orygn.tech/products/beaconly) |
 
 ---
 
