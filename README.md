@@ -36,7 +36,7 @@ Hosted tools and applications maintained by Orygn.
 | **Deposit Record** | Free, statute-cited security deposit return tool for small landlords | [orygn.tech/products/deposit-record](https://orygn.tech/products/deposit-record) |
 | **DiligenceDesk** | Due-diligence workflow and document review | [orygn.tech/products/diligencedesk](https://orygn.tech/products/diligencedesk) |
 | **Vendor Access Vault** | Vendor credential and access tracking | [orygn.tech/products/vendor-vault](https://orygn.tech/products/vendor-vault) |
-| **WebShield** | Lightweight website protection layer | [orygn.tech/products/webshield](https://orygn.tech/products/webshield) |
+| **WebShield** | Website security scanner: headers, TLS, DNS, email protection and known vulnerabilities | [orygn.tech/products/webshield](https://orygn.tech/products/webshield) |
 | **BitSeal** | File integrity and tamper detection | [orygn.tech/products/bitseal](https://orygn.tech/products/bitseal) |
 | **Beaconly** | Free AI discoverability audit for any site | [orygn.tech/products/beaconly](https://orygn.tech/products/beaconly) |
 
