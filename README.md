@@ -49,9 +49,6 @@ Smaller security utilities published under the Orygn umbrella.
 | Tool | Purpose | Link |
 | --- | --- | --- |
 | **CI Evidence Pack** | Collect CI/CD evidence for audits | [orygn.tech/products/ci-evidence-pack](https://orygn.tech/products/ci-evidence-pack) |
-| **Entra OAuth Consent Auditor** | Review risky OAuth consents in Microsoft Entra | [orygn.tech/products/entra-oauth-consent-auditor](https://orygn.tech/products/entra-oauth-consent-auditor) |
-| **Entra Credential Sentinel** | Track stale and high-risk credentials in Entra | [orygn.tech/products/entra-credential-sentinel](https://orygn.tech/products/entra-credential-sentinel) |
-| **Zombie Account Hunter** | Find abandoned accounts across identity systems | [orygn.tech/products/zombie-account-hunter](https://orygn.tech/products/zombie-account-hunter) |
 
 ---
 
